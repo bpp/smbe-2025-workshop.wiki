@@ -16,6 +16,10 @@
 * [Sequence file](Control-file-format-and-options#sequence-file)
 * [Control file](Control-file-format-and-options#control-file)
 
+## [Models of gene flow](Models-of-gene-flow)
+* [Multispecies coalescent with introgression (MSC-I) model](Models-of-gene-flow#multispecies-coalescent-with-introgression-msc-i-model)
+* [Multispecies coalescent with migration (MSC-M) model](Models-of-gene-flow#multispecies-coalescent-with-migration-msc-m-model)
+
 ## [Demo: Parameter estimation under the MSC-I model](Parameter-estimation-under-the-MSC-I-model)
 * [Running BPP](Parameter-estimation-under-the-MSC-I-model#Running-BPP)
 * [Output files](Parameter-estimation-under-the-MSC-I-model#Output-files)

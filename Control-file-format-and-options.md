@@ -134,9 +134,9 @@ sampfreq = 2           # log sample every 2nd step (after burnin)
 # threads = 2          # threads = threads_count
   threads = 2 1 1      # threads = threads_count starting_core step
 ```
-### Priors on theta and tau
+### Priors on theta, tau and phi
 
-All $\theta$ parameters (both modern and extinct ancestral species) in the MSC model are assigned one of the following four available priors:
+All $\theta$ parameters (both modern and extinct ancestral species) in the MSC/MSCI/MSCM models are assigned one of the following three available priors:
 
 ```
 thetaprior = gamma a b          # Gamma(a,b) 
@@ -151,7 +151,7 @@ tauprior = invgamma a b        # Inverse-Gamma(a,b)
 ```
 Inverse-Gamma is used by default if the distribution is not specified (e.g. thetaprior = a b)
 
-In our demo, we use a diffuse prior by setting the shape $a=2$, and we adjust the rate parameter ($b$) to reflect the mean ($a/b$).
+In our demo, we use a diffuse gamma prior by setting the shape $a=3$, and we adjust the rate parameter ($b$) to reflect the mean ($a/b$).
 
 ![](https://github.com/Pas-Kapli/phylophysalia2023/blob/main/figs/plot-prior.png)
 
@@ -175,6 +175,8 @@ qinvgamma(c(0.025, 0.975), a, b)   # calculates the 95% interval
 ```
 
 Small $\alpha$ values (e.g. 2,3) represent diffuse priors while larger values like 10,20,100 represent informative priors.
+
+![](https://github.com/bpp/smbe-2025-workshop/blob/main/figs/plot-prior-beta.png)
 
 #### Next: [Species Tree Inference with BPP](https://github.com/Pas-Kapli/phylophysalia2023/wiki/Species-tree-inference-(Baobab-dataset))
 

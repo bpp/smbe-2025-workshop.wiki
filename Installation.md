@@ -85,15 +85,6 @@ If using BASH, you can include the `$HOME/bin` folder in the path permanently by
 echo 'PATH=$PATH:$HOME/bin' >> $HOME/.bashrc
 ```
 
-### Using the Amazon Cloud
-
-A BPP binary is already available on the Amazon Cloud system used by Physalia, and is accessible by all users. It resides in the `/user/local/bin` folder which is in `$PATH`, and can be executed by running
-
-```bash
-bpp
-```
-from inside any folder.
-
 ### Using a generic HPC
 
 The following instructions serve as guidelines on how to install BPP on a server or a desktop Linux system.

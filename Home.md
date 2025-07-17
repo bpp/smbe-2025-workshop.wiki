@@ -23,3 +23,5 @@
 ## [Demo: Parameter estimation under the MSC-I model](Parameter-estimation-under-the-MSC-I-model)
 * [Running BPP](Parameter-estimation-under-the-MSC-I-model#Running-BPP)
 * [Output files](Parameter-estimation-under-the-MSC-I-model#Output-files)
+
+## [Optional: Hypothesis testing with BPP](Hypothesis-testing-with-BPP)

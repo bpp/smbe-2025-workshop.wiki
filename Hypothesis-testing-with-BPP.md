@@ -67,10 +67,10 @@ We will use the directory structure from the previous practical.
 cd
 mkdir -p BPP-DEMO/{MSCI,MSCM,BCA,ABC}
 cd BPP-DEMO
-wget -O MSCI/msci.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/msci.ctl
-wget -O MSCM/mscm.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/mscm.ctl
-wget -O ABC/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/abc.ctl
-wget -O BCA/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/bca.ctl
+wget -O MSCI/msci.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/data/msci.ctl
+wget -O MSCM/mscm.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/data/mscm.ctl
+wget -O ABC/abc.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/data/abc.ctl
+wget -O BCA/abc.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/data/bca.ctl
 ```
 **Note:** If you don't have `wget` installed you can use `curl`:
 
@@ -79,10 +79,10 @@ wget -O BCA/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/bca
 cd
 mkdir -p BPP-DEMO/{MSCI,MSCM,BCA,ABC}
 cd BPP-DEMO
-curl -L -o MSCI/msci.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/msci.ctl
-curl -L -o MSCM/mscm.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/mscm.ctl
-curl -L -o ABC/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/abc.ctl
-curl -L -o BCA/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/bca.ctl
+curl -L -o MSCI/msci.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/data/msci.ctl
+curl -L -o MSCM/mscm.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/data/mscm.ctl
+curl -L -o ABC/abc.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/data/abc.ctl
+curl -L -o BCA/abc.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/data/bca.ctl
 ```
 
 ```bash

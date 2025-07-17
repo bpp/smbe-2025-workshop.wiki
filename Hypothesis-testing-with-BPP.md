@@ -85,6 +85,8 @@ curl -L -o ABC/abc.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/
 curl -L -o BCA/abc.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/data/bca.ctl
 ```
 
+Next, we generate 32 control files for each model using the Gauss–Legendre quadrature rule. These are used for thermodynamic integration to estimate marginal likelihoods. 
+
 ```bash
 # Generate 32 control files for each model using the Gauss–Legendre quadrature rule
 # These are used for thermodynamic integration to estimate marginal likelihoods
@@ -92,6 +94,19 @@ cd MSCI; bpp --bfdriver msci.ctl --points 32; cd ../
 cd MSCM; bpp --bfdriver mscm.ctl --points 32; cd ../
 cd ABC; bpp --bfdriver abc.ctl --points 32; cd ../
 cd BCA; bpp --bfdriver abc.ctl --points 32; cd ../
+
+To ensure we got things right, we will inspect one of the generated control files:
+```bash
+# display the MSCI control file for point 3
+cat MSCI/msci.ctl.3
+```
+
+If everything was successful, you should see the `jobname` and `BayesFactorBeta` options have the following format:
+```
+jobname = msci-3
+BayesFactorBeta = 0.017619   # w=0.025392
+```
+and you should also see the file `msci.ctl.betaweights.csv` inside the MSCI folder (`model.ctl.betaweights.csv` in folder `MODEL/`).
 
 # Each generated control file is named model.ctl.X (X = 1..32) and has the same jobname (e.g. "msci")
 # We now update the jobname in each control file to ensure uniqueness, e.g. jobname = msci-X

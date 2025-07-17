@@ -77,6 +77,8 @@ You should obtain the following newick string, which is already included in your
 
 For more information on the `--msci-create` option, see the [documentation](https://github.com/bpp/bpp/releases/download/v4.8.2/msci-create.pdf) or section [Specifying an MSC-I model](https://github.com/bpp/smbe-2025-workshop/wiki/Models-of-gene-flow#specifying-an-msc-i-model).
 
+## Running BPP
+
 We will use the following control file for the inference (which already includes the correct MSC-I model):
 
 ```
@@ -108,5 +110,24 @@ We will use the following control file for the inference (which already includes
        #threads = 2 3 1
 ```
 
+Check that the BPP control files `BPP-DEMO/MSCI/msci-r1.ctl` and `BPP-DEMO/MSCI/msci-r2.ctl` point to the right PHYLIP (sequence alignment) and map files. They should have the following form:
+
+```
+ seqfile = ../data/mydatafile.txt
+Imapfile = ../data/Imap.txt
+```
+
+You can check by:
+```bash
+cd ~/BPP-DEMO/MSCI/
+grep 'seqfile =\|Imapfile =' msci-r{1,2}.ctl
+```
+
+Finally, run bpp:
+
+```bash
+cd ~/BPP-DEMO/MSCI
+bpp --cfile msci-r1.ctl
+```
 
 If you are running BPP on **your own PC** please follow the [Installation](Installation) instructions to obtain a BPP binary for your operating system and computer architecture.

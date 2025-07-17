@@ -61,3 +61,51 @@ Here, we will compare the fit of four models on our simulated data:
     <td>BCA</td><td>No gene flow, B and C sister</td><td><a href="https://github.com/bpp/smbe-2025-workshop/blob/main/data/bca.ctl">bca.ctl</a></td>
   </tr>
 </table>
+
+## Bayes factor approximation with the Savage-Dickey density ratio
+
+An approximation of Bayes factors can be done using the Savage-Dickey density ratio when the models we are comparing are **nested**, thus avoiding the expensive quadrature algorithm. 
+
+Suppose $(\phi^{(1)},\phi^{(2)},\ldots,\phi^{(N)})$ is an MCMC sample from the posterior $\pi(\phi\ |\ X)$. These are the $\phi$ values (introgression probability) sampled during the MCMC, with the values for other parameters ignored.
+
+We define a *null region* or region of null effects, $ø : |\phi - \phi_0| < \varepsilon$, inside which $\phi$ is very close to $\phi_0$. The null region is a small part of the parameter space for $M_1$ that represents $M_0$. We then define a Bayes factor to represent the evidence for $M_1$:
+
+$$ B_{10,\varepsilon} = \frac{1 - \mathbb{P}(ø\ |\ X)}{\mathbb{P}(ø\ |\ X)} / \frac{1 - \mathbb{P}(ø)}{\mathbb{P}(ø)} \approx \frac{\mathbb{P}(ø)}{\mathbb{P}(ø\ |\ X)}$$
+
+The above equation expresses the bayes factor as a ratio of prior and posterior probabilities of the null region for model M1.
+**Note**: this is **not** a log Bayes factor.
+
+For comparing model MSCI (episodic introgression from `B` to `C`) against model ABC (no gene flow) we have $\phi_0 = 0$ (no gene flow) and use a cutoff value of 0.01. We calculate the posterior as the proportion of $\phi$ samples inside Model 2 MCMC file **smaller** than the cutoff. The prior is simply the cumulative density function for our cutoff value. In our case the prior is $\Beta(a,b)$. The Bayes factor is the ratio of the prior and the posterior.
+The python code below illustrates the calculation.
+
+```python
+import pandas as pd
+
+# set our cutoff
+cutoff = 0.01
+
+# read the MCMC file for model 2 as a table
+data = pd.read_table('msci-r1.mcmc.txt')
+
+# posterior is the proportion of phi samples smaller than cutoff in the MCMC file
+posterior =  len(data.loc[data['phi:8<-6:T<-S'] < cutoff]) / len(data)
+
+# calculate prior
+# Note: the prior can be calculated using: scipy.stats.beta.cdf(cutoff,a=1,b=1)
+# but since Beta(a=1,b=1) corresponds to the uniform distribution, then the cdf = cutoff.
+prior = cutoff
+
+# calculate bayes factor
+bf = prior / posterior
+
+```
+
+You can download the following [script file](https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/scripts/savage-dickey.py):
+```
+wget https://raw.githubusercontent.com/bpp/smbe-2025-workshop/scripts/savage-dickey.py
+chmod +x savage-dickey.py
+./savage-dickey.py 0.01 "phi:8<-6:T<-S" 1 1 mcmc.model2.txt
+```
+**Note:** it's important to enclose the column name "phi:8<-6:T<-S" in quotes to escape the character <-, which may otherwise cause issues with the linux shell (bash).
+
+The syntax is: `./savage-dickey.py cutoff column beta_prior_a beta_prior_b mcmcfile`

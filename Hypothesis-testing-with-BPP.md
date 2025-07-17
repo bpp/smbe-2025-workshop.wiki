@@ -40,7 +40,7 @@ $$ \log f(X\ |\ M) \approx \frac{1}{2} \sum_{i=1}^n w_i \times {\cal E}_{\beta_i
 Determining the number of steps required can be challenging, but we can repeat the analysis with increasing numbers of steps to check the stability of the marginal lnL estimate.
 We will use 8 steps here to expedite the process, but we will also examine some results with 32 steps to assess the impact of the number of steps on marginal lnL estimates and model selection outcomes.
 
-## Practical
+## Practical 1: Estimating Marginal Likelihoods for Model Comparison
 
 Here, we will compare the fit of four models on our simulated data:
 
@@ -189,7 +189,7 @@ Compare your computed marginal likelihood values with the [reference results](ht
 
 Based on the marginal likelihoods, determine which model provides the best fit to the data.
 
-## Bayes factor approximation with the Savage-Dickey density ratio
+## Practical 2: Bayes factor approximation with the Savage-Dickey density ratio
 
 When comparing **nested models**, we can approximate the Bayes factor using the **Savage–Dickey density ratio**. This method avoids the computational cost of thermodynamic integration and quadrature, making it a convenient alternative when applicable.
 

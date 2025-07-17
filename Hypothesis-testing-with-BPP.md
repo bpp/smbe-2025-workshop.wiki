@@ -62,6 +62,12 @@ Here, we will compare the fit of four models on our simulated data:
   </tr>
 </table>
 
+
+```bash
+bpp --bfdriver mscm.ctl --points 32
+for i in {1..32}; do sed -i "s/mscm/mscm-${i}/" mscm.ctl.$i; done
+```
+
 ## Bayes factor approximation with the Savage-Dickey density ratio
 
 An approximation of Bayes factors can be done using the Savage-Dickey density ratio when the models we are comparing are **nested**, thus avoiding the expensive quadrature algorithm. 

@@ -525,6 +525,72 @@ Species tree network with taus and thetas:
   </tr>
 </table>
 
+## Convergence
+
+Try completing 4 runs and analyze convergence. A helpful tool is [Tracer](https://github.com/beast-dev/tracer), but BPP provides some helpful summary statistics too. Here, we provide a python script ([scatter-params.py](https://raw.githubusercontent.com/bpp/bpp-tutorial-geneflow/main/third-day/scripts/scatter-params.py)) to help plot posterior means and 95% CI for theta and tau parameters. If we are satisfied, we can use one MCMC analysis from BPP or combine them to report parameter estimates. The plotting script can be executed from the command line with
+
+```bash
+# download script
+wget https://raw.githubusercontent.com/bpp/bpp-tutorial-geneflow/main/third-day/scripts/scatter-params.py
+
+# add execute permission
+chmod +x scatter-params.py
+
+# run script on your two mcmc files
+./scatter-params.py mcmc1.txt mcmc2.txt
+```
+
+**Note:** If you are using {ana,mini,''}conda or similar package managers and get an error when running the above command, then please run the script using:
+```bash
+python3 scatter-params.py mcmc1.txt mcmc2.txt
+```
+
+The script will produce scatter plots that visualise the posterior means and 95\% CI for parameters &tau; and &theta;
+
+![](https://github.com/bpp/smbe-2025-workshop/blob/main/figs/pmeans-msci.png)
+
+
+## Sample result files
+
+Below are some results from our runs. 
+
+<table>
+<tr>
+  <td rowspan=2><b>Model</b></td><td colspan=2><b>Run 1</b></td><td colspan=2><b>Run 2</b></td>
+</tr>
+<tr>
+  <td><b>Output</b></td><td><b>Tarball</b></td><td><b>Output</b></td><td><b>Tarball</b></td>
+</tr>
+<tr>
+  <td>MSC-I</td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci-r1.txt">msci-r1.txt</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci-r1.tar.gz">msci-r1.tar.gz</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci-r2.txt">msci-r2.txt</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci-r2.tar.gz">msci-r2.tar.gz</a></td>
+</tr>
+<tr>
+  <td>MSC-M</td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/mscm-r1.txt">mscm-r1.txt</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/mscm-r1.tar.gz">mscm-r1.tar.gz</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/mscm-r2.txt">mscm-r2.txt</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/mscm-r2.tar.gz">mscm-r2.tar.gz</a></td>
+</tr>
+<tr>
+  <td>ABC</td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/abc-r1.txt">abc-r1.txt</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/abc-r1.tar.gz">abc-r1.tar.gz</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/abc-r2.txt">abc-r2.txt</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/abc-r2.tar.gz">abc-r2.tar.gz</a></td>
+</tr>
+<tr>
+  <td>BCA</td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/bca-r1.txt">bca-r1.txt</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/bca-r1.tar.gz">bca-r1.tar.gz</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/bca-r2.txt">bca-r2.txt</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/bca-r2.tar.gz">bca-r2.tar.gz</a></td>
+</tr>
+</table>
+
 
 ### Additional options
 

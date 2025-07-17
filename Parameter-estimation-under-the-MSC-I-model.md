@@ -79,6 +79,8 @@ For more information on the `--msci-create` option, see the [documentation](http
 
 ## Running BPP
 
+**Note:** If you are running BPP on **your own PC** please follow the [Installation](Installation) instructions to obtain a BPP binary for your operating system and computer architecture.
+
 We will use the following control file for the inference (which already includes the correct MSC-I model):
 
 ```
@@ -139,7 +141,7 @@ bpp --no-pin --cfile baobab.A00.msci.ctl
 Typically, we need to make at least two runs in order to check for convergence. We will compare runs when they finish.
 
 
-If you are running BPP on **your own PC** please follow the [Installation](Installation) instructions to obtain a BPP binary for your operating system and computer architecture.
+
 
 BF:
 ```bash

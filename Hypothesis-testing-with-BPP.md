@@ -219,7 +219,22 @@ The approximation reflects how much more (or less) plausible the null region bec
 
 **Note**: this is **not** a log Bayes factor.
 
-For comparing model MSCI (episodic introgression from `B` to `C`) against model ABC (no gene flow) we have $\phi_0 = 0$ (no gene flow) and use a cutoff value of 0.01. We calculate the posterior as the proportion of $\phi$ samples inside Model 2 MCMC file **smaller** than the cutoff. The prior is simply the cumulative density function for our cutoff value. In our case the prior is $Beta(a,b)$. The Bayes factor is the ratio of the prior and the posterior.
+To compare **model MSCI** (episodic introgression from population `B` to `C`) against **model ABC** (no gene flow), we set $\phi_0 = 0$ to represent the null hypothesis of no introgression. We define a small **null region** around $\phi_0$ using a cutoff value of 0.01, i.e., we treat $\phi < 0.01$ as effectively equivalent to no gene flow.
+
+- The **posterior probability** of the null region is estimated as the proportion of $\phi$ values in the MCMC sample (from model MSCI) that are **less than 0.01**.
+- The **prior probability** of the null region is calculated using the cumulative distribution function (CDF) of the prior on $\phi$, which is assumed to follow a $\mathrm{Beta}(a, b)$ distribution.
+
+The Bayes factor in favor of **model MSCI** over **ABC** is then approximated as the ratio of the prior to the posterior probability of the null region:
+
+$$
+B_{10} \approx \frac{\mathbb{P}(\phi < 0.01)}{\mathbb{P}(\phi < 0.01 \mid X)}
+$$
+
+This quantifies how much more (or less) likely the data make the null region compared to the prior belief.
+
+
+
+
 The python code below illustrates the calculation.
 
 ```python

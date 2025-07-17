@@ -47,7 +47,7 @@ cd ~/BPP-DEMO
 tree --charset=ascii
 ```
 
-## Constructing the newick format for an MSC-I model
+## Constructing the newick format for an MSC-I model (Optional)
 
 To create the newick format for the MSC-I model you can use the BPP `--msci-create` utility. Revisit the section [Specifying an MSC-I model](https://github.com/bpp/smbe-2025-workshop/wiki/Models-of-gene-flow#specifying-an-msc-i-model) if you need help.
 

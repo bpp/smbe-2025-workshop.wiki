@@ -47,6 +47,10 @@ cd ~/BPP-DEMO
 tree --charset=ascii
 ```
 
+## Constructing the newick format for an MSC-I model
+
+To create the newick format for the MSC-I model you can use the BPP `--msci-create` utility. Create a file called `baobab-msci-defs.txt` and use the following specifications to define the MSC-I model:
+
 
 If you are running BPP on **your own PC** please follow the [Installation](Installation) instructions to obtain a BPP binary for your operating system and computer architecture.
 

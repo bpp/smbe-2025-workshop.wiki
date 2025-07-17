@@ -49,8 +49,33 @@ tree --charset=ascii
 
 ## Constructing the newick format for an MSC-I model
 
-To create the newick format for the MSC-I model you can use the BPP `--msci-create` utility. Create a file called `baobab-msci-defs.txt` and use the following specifications to define the MSC-I model:
+To create the newick format for the MSC-I model you can use the BPP `--msci-create` utility. Revisit the section [Specifying an MSC-I model](https://github.com/bpp/smbe-2025-workshop/wiki/Models-of-gene-flow#specifying-an-msc-i-model) if you need help.
 
+The MSC-I newick format is already provided for you in the files `msci-r1.ctl` and `msci-r2.ctl`. Below are the steps how to create it.
+Create a file called `msci-defs.txt` and use the following specifications to define the MSC-I model:
+
+```
+tree (A,(B,C)V)R;
+hybridization V B, R C as S T tau=no,yes phi=0.3
+```
+You can create the file with the following commands without the need of using an editor:
+```bash
+cd ~/BPP-DEMO
+echo 'tree ((A,B)V,C)R;' > msci-defs.txt
+echo 'hybridization V B, R C as S T tau=no,yes phi=0.3' >> msci-defs.txt
+```
+
+and then run the `--msci-create` switch:
+```bash
+bpp --msci-create msci-defs.txt
+```
+
+You should obtain the following newick string, which is already included in your control files:
+```
+((A,(T[&phi=0.300000,tau-parent=no],B)S)V, (C)T[&phi=0.700000,tau-parent=yes])R;
+```
+
+For more information on the `--msci-create` option, see the [documentation](https://github.com/bpp/bpp/releases/download/v4.8.2/msci-create.pdf) or section [Specifying an MSC-I model](https://github.com/bpp/smbe-2025-workshop/wiki/Models-of-gene-flow#specifying-an-msc-i-model).
 
 If you are running BPP on **your own PC** please follow the [Installation](Installation) instructions to obtain a BPP binary for your operating system and computer architecture.
 

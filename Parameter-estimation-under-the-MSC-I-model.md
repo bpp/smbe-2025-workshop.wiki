@@ -276,7 +276,9 @@ New finetune:      3.74383 0.00310 0.00693 0.01628 0.00068 0.04097 0.08331
 
 18:09 spent in MCMC
 ```
+
 The last part provides a summary:
+```
 Node-Index  Node-Type  Node-Label
 ---------------------------------
 1           Tip        A

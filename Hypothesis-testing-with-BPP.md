@@ -72,9 +72,10 @@ wget -O MSCM/mscm.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/m
 wget -O ABC/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/abc.ctl
 wget -O BCA/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/bca.ctl
 ```
-if you don't have `wget` installed you can use `curl`:
+**Note:** If you don't have `wget` installed you can use `curl`:
 
 ```bash
+# Optional -- if wget not available
 cd
 mkdir -p BPP-DEMO/{MSCI,MSCM,BCA,ABC}
 cd BPP-DEMO

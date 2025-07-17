@@ -140,3 +140,9 @@ Typically, we need to make at least two runs in order to check for convergence. 
 
 
 If you are running BPP on **your own PC** please follow the [Installation](Installation) instructions to obtain a BPP binary for your operating system and computer architecture.
+
+BF:
+```bash
+bpp --bfdriver mscm.ctl --points 32
+for i in {1..32}; do sed -i "s/mscm/mscm-${i}/" mscm.ctl.$i; done
+```

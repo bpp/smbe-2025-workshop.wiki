@@ -130,4 +130,13 @@ cd ~/BPP-DEMO/MSCI
 bpp --cfile msci-r1.ctl
 ```
 
+If you run into problems with core pinning, or BPP exits with the error: "Error while pinning thread to core." then try running BPP with the `--no-pin` option:
+
+```bash
+bpp --no-pin --cfile baobab.A00.msci.ctl
+```
+
+Typically, we need to make at least two runs in order to check for convergence. We will compare runs when they finish.
+
+
 If you are running BPP on **your own PC** please follow the [Installation](Installation) instructions to obtain a BPP binary for your operating system and computer architecture.

@@ -185,6 +185,9 @@ for model in ABC BCA MSCM; do
   cd ..
 done
 ```
+Compare your computed marginal likelihood values with the [reference results](https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/output/bf-results.txt) to verify correctness.
+
+Based on the marginal likelihoods, determine which model provides the best fit to the data.
 
 ## Bayes factor approximation with the Savage-Dickey density ratio
 

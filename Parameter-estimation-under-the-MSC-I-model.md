@@ -559,33 +559,41 @@ Below are some results from our runs.
   <td rowspan=2><b>Model</b></td><td colspan=2 align="center"><b>Run 1</b></td><td colspan=2 align="center"><b>Run 2</b></td>
 </tr>
 <tr>
-  <td align="center"><b>Output</b></td><td align="center"><b>Tarball</b></td><td align="center"><b>Output</b></td><td align="center"><b>Tarball</b></td>
+  <td align="center"><b>CTL</b></td><td align="center"><b>Output</b></td><td align="center"><b>Tarball</b></td><td align="center"><b>CTL</b></td><td align="center"><b>Output</b></td><td align="center"><b>Tarball</b></td>
 </tr>
 <tr>
   <td>MSC-I</td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/data/msci-r1.ctl">msci-r1.ctl</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci-r1.txt">msci-r1.txt</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci-r1.tar.gz">msci-r1.tar.gz</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/data/msci-r2.ctl">msci-r2.ctl</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci-r2.txt">msci-r2.txt</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci-r2.tar.gz">msci-r2.tar.gz</a></td>
 </tr>
 <tr>
   <td>MSC-M</td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/data/mscm-r1.ctl">mscm-r1.ctl</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/mscm-r1.txt">mscm-r1.txt</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/mscm-r1.tar.gz">mscm-r1.tar.gz</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/data/mscm-r2.ctl">mscm-r2.ctl</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/mscm-r2.txt">mscm-r2.txt</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/mscm-r2.tar.gz">mscm-r2.tar.gz</a></td>
 </tr>
 <tr>
   <td>ABC</td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/data/abc-r1.ctl">abc-r1.ctl</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/abc-r1.txt">abc-r1.txt</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/abc-r1.tar.gz">abc-r1.tar.gz</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/data/abc-r2.ctl">abc-r2.ctl</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/abc-r2.txt">abc-r2.txt</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/abc-r2.tar.gz">abc-r2.tar.gz</a></td>
 </tr>
 <tr>
   <td>BCA</td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/data/bca-r1.ctl">bca-r1.ctl</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/bca-r1.txt">bca-r1.txt</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/bca-r1.tar.gz">bca-r1.tar.gz</a></td>
+  <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/data/bca-r2.ctl">bca-r2.ctl</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/bca-r2.txt">bca-r2.txt</a></td>
   <td><a href="https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/bca-r2.tar.gz">bca-r2.tar.gz</a></td>
 </tr>

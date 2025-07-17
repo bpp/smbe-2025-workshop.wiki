@@ -280,3 +280,5 @@ chmod +x savage-dickey.py
 **Note:** it's important to enclose the column name "phi:8<-6:T<-S" in quotes to escape the character <-, which may otherwise cause issues with the linux shell (bash).
 
 The syntax is: `./savage-dickey.py cutoff column beta_prior_a beta_prior_b mcmcfile`
+
+Based on the Bayes factor approximation, decide which model provides the best fit to the data.

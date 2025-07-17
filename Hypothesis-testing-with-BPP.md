@@ -219,6 +219,18 @@ The approximation reflects how much more (or less) plausible the null region bec
 
 **Note**: this is **not** a log Bayes factor.
 
+### Intuition Behind the Savage–Dickey Ratio
+
+Think of the Bayes factor as a measure of how much the data **compress** or **concentrate** the probability mass around $\phi_0$ (the null hypothesis). If the data strongly support the null, then the posterior will place **more mass** near $\phi_0$ than the prior did, and the Bayes factor will favor $M_0$.
+
+- If the **posterior concentrates** around $\phi = 0$ compared to the prior, we gain evidence *against* gene flow.
+- If the **posterior spreads away** from $\phi = 0$, placing less mass in the null region, we gain evidence *for* gene flow (i.e., support for $M_1$).
+
+This method is especially useful because it allows us to quantify support for or against the null without requiring marginal likelihood estimation over the full parameter space.
+
+
+### Comparing the MSCI against the ABC model
+
 To compare **model MSCI** (episodic introgression from population `B` to `C`) against **model ABC** (no gene flow), we set $\phi_0 = 0$ to represent the null hypothesis of no introgression. We define a small **null region** around $\phi_0$ using a cutoff value of 0.01, i.e., we treat $\phi < 0.01$ as effectively equivalent to no gene flow.
 
 - The **posterior probability** of the null region is estimated as the proportion of $\phi$ values in the MCMC sample (from model MSCI) that are **less than 0.01**.

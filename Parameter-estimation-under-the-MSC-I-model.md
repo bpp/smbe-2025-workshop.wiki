@@ -77,5 +77,36 @@ You should obtain the following newick string, which is already included in your
 
 For more information on the `--msci-create` option, see the [documentation](https://github.com/bpp/bpp/releases/download/v4.8.2/msci-create.pdf) or section [Specifying an MSC-I model](https://github.com/bpp/smbe-2025-workshop/wiki/Models-of-gene-flow#specifying-an-msc-i-model).
 
-If you are running BPP on **your own PC** please follow the [Installation](Installation) instructions to obtain a BPP binary for your operating system and computer architecture.
+We will use the following control file for the inference (which already includes the correct MSC-I model):
 
+```
+          seed = -1
+
+       seqfile = ../data/mydatafile.txt
+      Imapfile = ../data/Imap.txt
+       jobname = msci-r1
+
+  species&tree = 3 A B C 
+                   2 2 2
+                   ((A,(B ,T[&phi=0.6,&tau-parent=no])S)V,(C)T[tau-parent=yes])R;
+
+       usedata = 1  * 0: no data (prior); 1:seq like
+         nloci = 50 * number of data sets in seqfile
+
+     cleandata = 1    * remove sites with ambiguity data (1:yes, 0:no)?
+
+    thetaprior = gamma 3 200   # gamma(a, b) for theta
+      tauprior = gamma 3 200   # gamma(a, b) for root tau
+      phiprior = 1 1           # Beta(a, b) for phi
+
+      finetune = 1
+
+         print = 1 0 0 0   * MCMC samples, locusrate, heredityscalars, Genetrees
+        burnin = 32000
+      sampfreq = 2
+       nsample = 500000
+       #threads = 2 3 1
+```
+
+
+If you are running BPP on **your own PC** please follow the [Installation](Installation) instructions to obtain a BPP binary for your operating system and computer architecture.

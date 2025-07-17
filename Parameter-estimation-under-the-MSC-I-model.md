@@ -176,6 +176,23 @@ T               7     N/A     N/A       5   Mirrored hybridization node [Hybrid 
 .
 .
 ```
+The last two lines of the output table:
+```
+T               6       2     N/A       3   [tau = 1, phi = 0.400000, prop_tau = 1, has_phi = 0]
+T               7     N/A     N/A       5   Mirrored hybridization node [Hybrid = T (6)]   [tau = 0, phi = 0.600000, prop_tau = 0, has_phi = 1]  phi_T : S -> T
+```
+indicate that node `T` is a *hybridization node*, which has two parents and therefore appears twice in the table - once for each parent: node `R` (index 3) and node `S` (index 5).
+The parameter `phi_T : S -> T` ($\varphi_T$) specifies the proportion of genetic information in **T** that originates from population **S**.
+
+The next section of the output displays values printed to the screen during the MCMC run. These can be grouped into three main categories:
+* **Progress indicator:** The first column reports the percentage of the MCMC run completed. Negative values indicate that the chain is still in the burn-in phase.
+* **Acceptance proportions:** The next block of columns shows the acceptance rates (`Pjump`) for each enabled MCMC move. In this example,nine proposals are active.
+* **Chain state summaries:** The remaining columns display running averages for a subset of model parameters. In this case we have three population sizes ($\theta$), three divergence times ($\tau$), the introgression probability ($\varphi$), the sum of gene tree log-densities, and the mean log-likelihood.
+
+Since the `finetune` option was set to 1, BPP adaptively tunes step-lengths during the burn-in phase to target acceptance rates around 30%. It typically performs four rounds of tuning, reporting:
+* `Current Pjump`: current acceptance proportions for each MCMC move
+* `Current finetune`: current step-length values (tuning parameters), and
+* `New finetune`: the updated values optimized for the next phase of sampling
 
 
 BF:

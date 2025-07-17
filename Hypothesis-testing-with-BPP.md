@@ -202,7 +202,9 @@ These models are nested, since $M_0$ is a special case of $M_1$ with a fixed par
 Let $(\phi^{(1)},\phi^{(2)},\ldots,\phi^{(N)})$ be an MCMC sample from the **posterior distribution** $\pi(\phi\ |\ X)$ under model $M_1$. These are the $\phi$ values (introgression probability) sampled during the MCMC, with the values for other parameters ignored.
 
 To approximate the Bayes factor, we define a *null region* or region of null effects,around $\phi_0$, for example:
- $$ ø : |\phi - \phi_0| < \varepsilon $$
+
+ $$ ø := \\{ \phi\ :\ |\phi - \phi_0| < \varepsilon\\} $$
+
 The null region is a small part of the parameter space for $M_1$ that represents $M_0$, i.e. represnts value of $\phi$ that are "effectively zero" within a small tolerance $\varepsilon$.
 
 The Bayes factor in favor of $M_1$ over $M_0$ is then approximated by:

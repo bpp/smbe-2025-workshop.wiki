@@ -62,6 +62,27 @@ Here, we will compare the fit of four models on our simulated data:
   </tr>
 </table>
 
+We will use the directory structure from the previous practical.
+```bash
+cd
+mkdir -p BPP-DEMO/{MSCI,MSCM,BCA,ABC}
+cd BPP-DEMO
+wget -O MSCI/msci.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/msci.ctl
+wget -O MSCM/mscm.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/mscm.ctl
+wget -O ABC/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/abc.ctl
+wget -O BCA/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/bca.ctl
+```
+if you don't have `wget` installed you can use `curl`:
+
+```bash
+cd
+mkdir -p BPP-DEMO/{MSCI,MSCM,BCA,ABC}
+cd BPP-DEMO
+curl -L -o MSCI/msci.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/msci.ctl
+curl -L -o MSCM/mscm.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/mscm.ctl
+curl -L -o ABC/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/abc.ctl
+curl -L -o BCA/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/bca.ctl
+```
 
 ```bash
 bpp --bfdriver mscm.ctl --points 32

@@ -75,7 +75,7 @@ wget -O BCA/abc.ctl https://github.com/bpp/smbe-2025-workshop/blob/main/data/bca
 **Note:** If you don't have `wget` installed you can use `curl`:
 
 ```bash
-# Optional -- if wget not available
+# Alternative -- if wget not available
 cd
 mkdir -p BPP-DEMO/{MSCI,MSCM,BCA,ABC}
 cd BPP-DEMO

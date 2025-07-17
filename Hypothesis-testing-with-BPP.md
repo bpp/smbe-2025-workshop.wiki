@@ -39,3 +39,25 @@ $$ \log f(X\ |\ M) \approx \frac{1}{2} \sum_{i=1}^n w_i \times {\cal E}_{\beta_i
 
 Determining the number of steps required can be challenging, but we can repeat the analysis with increasing numbers of steps to check the stability of the marginal lnL estimate.
 We will use 8 steps here to expedite the process, but we will also examine some results with 32 steps to assess the impact of the number of steps on marginal lnL estimates and model selection outcomes.
+
+## Practical
+
+Here, we will compare the fit of four models on our simulated data:
+
+<table>
+  <tr>
+    <td><b>Model</b></td><td><b>Description</b></td><td><b>Control file</b></td>
+  </tr>
+  <tr>
+    <td>MSC-I</td><td>Episodic introgression from B to C</td><td><a href="https://github.com/bpp/smbe-2025-workshop/blob/main/data/msci.ctl">msci.ctl</a></td>
+  </tr>
+  <tr>
+    <td>MSC-M</td><td>Continuous migration from B to C</td><td><a href="https://github.com/bpp/smbe-2025-workshop/blob/main/data/mscm.ctl">mscm.ctl</a></td>
+  </tr>
+  <tr>
+    <td>ABC</td><td>No gene flow, A and B sister</td><td><a href="https://github.com/bpp/smbe-2025-workshop/blob/main/data/abc.ctl">abc.ctl</a></td>
+  </tr>
+  <tr>
+    <td>BCA</td><td>No gene flow, B and C sister</td><td><a href="https://github.com/bpp/smbe-2025-workshop/blob/main/data/bca.ctl">bca.ctl</a></td>
+  </tr>
+</table>

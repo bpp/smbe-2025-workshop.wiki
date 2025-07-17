@@ -95,6 +95,15 @@ cd MSCM; bpp --bfdriver mscm.ctl --points 32; cd ../
 cd ABC; bpp --bfdriver abc.ctl --points 32; cd ../
 cd BCA; bpp --bfdriver abc.ctl --points 32; cd ../
 
+# Each generated control file is named model.ctl.X (X = 1..32) and has the same jobname (e.g. "msci")
+# We now update the jobname in each control file to ensure uniqueness, e.g. jobname = msci-X
+# and avoid having different runs write to the same files
+for i in {1..32}; do sed -i "s/msci/msci-${i}/" MSCI/msci.ctl.$i; done
+for i in {1..32}; do sed -i "s/mscm/mscm-${i}/" MSCM/mscm.ctl.$i; done
+for i in {1..32}; do sed -i "s/abc/abc-${i}/" ABC/abc.ctl.$i; done
+for i in {1..32}; do sed -i "s/bca/bca-${i}/" BCA/bca.ctl.$i; done
+```
+
 To ensure we got things right, we will inspect one of the generated control files:
 ```bash
 # display the MSCI control file for point 3
@@ -108,14 +117,7 @@ BayesFactorBeta = 0.017619   # w=0.025392
 ```
 and you should also see the file `msci.ctl.betaweights.csv` inside the MSCI folder (`model.ctl.betaweights.csv` in folder `MODEL/`).
 
-# Each generated control file is named model.ctl.X (X = 1..32) and has the same jobname (e.g. "msci")
-# We now update the jobname in each control file to ensure uniqueness, e.g. jobname = msci-X
-# and avoid having different runs write to the same files
-for i in {1..32}; do sed -i "s/msci/msci-${i}/" MSCI/msci.ctl.$i; done
-for i in {1..32}; do sed -i "s/mscm/mscm-${i}/" MSCM/mscm.ctl.$i; done
-for i in {1..32}; do sed -i "s/abc/abc-${i}/" ABC/abc.ctl.$i; done
-for i in {1..32}; do sed -i "s/bca/bca-${i}/" BCA/bca.ctl.$i; done
-```
+
 
 ## Bayes factor approximation with the Savage-Dickey density ratio
 

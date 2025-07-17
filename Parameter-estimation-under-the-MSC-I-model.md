@@ -12,7 +12,7 @@ wget https://github.com/bpp/smbe-2025-workshop/raw/main/data/BPP-DEMO.tar.gz
 tar zxvf BPP-DEMO.tar.gz
 ```
 **Note:** If `wget` is not available on your machine, you can use `curl` instead:
-```
+```bash
 cd
 curl -L -O https://github.com/bpp/smbe-2025-workshop/raw/main/data/BPP-DEMO.tar.gz
 tar zxvf BPP-DEMO.tar.gz

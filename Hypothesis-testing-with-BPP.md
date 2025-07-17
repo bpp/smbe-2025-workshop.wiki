@@ -161,6 +161,30 @@ sed -i 's/,,/,/' bf.txt
 cut -f 2,3 -d',' bf.txt | tail -n +2 | awk -F ',' '{printf "%.6f\n", $1 * $2}' | paste -sd+ | bc -l | awk '{printf "%.6f\n", $1/2}'
 ```
 
+You can repeat the same procedure for the remaining three models (ABC, BCA, and MSCM) by replacing the directory and file name prefixes accordingly. The following loop automates the marginal likelihood calculation for each model:
+
+```bash
+cd ../  # move back to the BF/ directory
+
+for model in ABC BCA MSCM; do
+  cd $model
+
+  # Extract BFbeta values
+  grep ${model,,}-{1..32}.txt -e BFbeta | cut -d '=' -f 3 | sed 's/^ //' > col32.txt
+
+  # Combine integration weights with BFbeta values
+  paste -d ',' <(tail -n +2 ${model,,}.ctl.betaweights.csv) col32.txt > bf.txt
+
+  # Remove any extra comma from the third column
+  sed -i 's/,,/,/' bf.txt
+
+  # Compute marginal likelihood
+  echo -n "$model marginal log-likelihood: "
+  cut -f 2,3 -d',' bf.txt | tail -n +2 | awk -F ',' '{printf "%.6f\n", $1 * $2}' | paste -sd+ | bc -l | awk '{printf "%.6f\n", $1/2}'
+
+  cd ..
+done
+```
 
 ## Bayes factor approximation with the Savage-Dickey density ratio
 

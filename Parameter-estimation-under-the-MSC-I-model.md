@@ -556,10 +556,10 @@ Below are some results from our runs.
 
 <table>
 <tr>
-  <td rowspan=2><b>Model</b></td><td colspan=2><b>Run 1</b></td><td colspan=2><b>Run 2</b></td>
+  <td rowspan=2><b>Model</b></td><td colspan=2 align="center"><b>Run 1</b></td><td colspan=2 align="center"><b>Run 2</b></td>
 </tr>
 <tr>
-  <td><b>Output</b></td><td><b>Tarball</b></td><td><b>Output</b></td><td><b>Tarball</b></td>
+  <td align="center"><b>Output</b></td><td align="center"><b>Tarball</b></td><td align="center"><b>Output</b></td><td align="center"><b>Tarball</b></td>
 </tr>
 <tr>
   <td>MSC-I</td>

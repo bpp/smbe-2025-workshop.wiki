@@ -135,12 +135,47 @@ bpp --cfile msci-r1.ctl
 If you run into problems with core pinning, or BPP exits with the error: "Error while pinning thread to core." then try running BPP with the `--no-pin` option:
 
 ```bash
-bpp --no-pin --cfile baobab.A00.msci.ctl
+bpp --no-pin --cfile msci-r1.ctl
 ```
 
 Typically, we need to make at least two runs in order to check for convergence. We will compare runs when they finish.
 
+### :zzz: Synchronization point: Make sure everybody reached this stage
 
+Once the analysis is complete, we will examine the BPP output. The initial section contains a table summarizing the node relationships in the species tree, along with details of any nodes involved in hybridization or introgression events.
+See a sample [output file](https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci/msci-r1.txt) for the MSC-I analysis.
+
+```
+Analysis started at: Thu Jul 17 12:32:51 2025
+Using BPP version: 4.8.5
+pver sha1: eb6e8ab5b5817dc11767a317a276d89994004284
+Command: bpp --cfile msci-r1.ctl 
+
+Seed: 42845557 (randomly generated)
+Initial species tree: ((A,(B ,T[&phi=0.6,&tau-parent=no])S)V,(C)T[tau-parent=yes])R;
+Species tree contains hybridization/introgression events.
+
+Hybridization events: 1
+Bidirectional introgressions: 0
+Label        Node  Child1  Child2  Parent
+A               0     N/A     N/A       4
+B               1     N/A     N/A       5
+C               2     N/A     N/A       6
+R               3       4       6     N/A
+V               4       0       5       3
+S               5       1       7       4
+T               6       2     N/A       3   [tau = 1, phi = 0.400000, prop_tau = 1, has_phi = 0]
+T               7     N/A     N/A       5   Mirrored hybridization node [Hybrid = T (6)]   [tau = 0, phi = 0.600000, prop_tau = 0, has_phi = 1]  phi_T : S -> T
+
+
+ Locus | Model | Sequences | Length | Ambiguous sites | Compressed | Base freqs 
+-------+-------+-----------+--------+-----------------+------------+------------
+     1 |  JC69 |         6 |   1000 |               0 |          8 |      Fixed 
+     2 |  JC69 |         6 |   1000 |               0 |         13 |      Fixed 
+.
+.
+.
+```
 
 
 BF:

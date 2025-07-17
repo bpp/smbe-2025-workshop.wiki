@@ -104,20 +104,25 @@ for i in {1..32}; do sed -i "s/abc/abc-${i}/" ABC/abc.ctl.$i; done
 for i in {1..32}; do sed -i "s/bca/bca-${i}/" BCA/bca.ctl.$i; done
 ```
 
-To ensure we got things right, we will inspect one of the generated control files:
+To verify the result, inspect one of the generated control files:
 ```bash
-# display the MSCI control file for point 3
+# Display the MSCI control file for integration point 3
 cat MSCI/msci.ctl.3
 ```
 
-If everything was successful, you should see the `jobname` and `BayesFactorBeta` options have the following format:
+If everything worked correctly, you should see that:
+* The `jobname` is unique to the control file, e.g.:
 ```
 jobname = msci-3
+```
+
+* The `BayesFactorBeta` value is set appropriately for the integration point, e.g.:
+```
 BayesFactorBeta = 0.017619   # w=0.025392
 ```
-and you should also see the file `msci.ctl.betaweights.csv` inside the MSCI folder (`model.ctl.betaweights.csv` in folder `MODEL/`).
+* A file named `msci.ctl.betaweights.csv` has been created inside the `MSCI/` folder. This file contains the integration weights and temperatures used for thermodynamic integration (`model.ctl.betaweights.csv` is generated in each `MODEL/` directory).
 
-
+Next, we should run BPP on all 32 × 4 = 128 control files (32 per models) to obtain the power posterior samples needed to approximate the marginal likelihoods for model comparison.
 
 ## Bayes factor approximation with the Savage-Dickey density ratio
 

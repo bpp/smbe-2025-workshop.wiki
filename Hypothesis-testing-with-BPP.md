@@ -122,7 +122,45 @@ BayesFactorBeta = 0.017619   # w=0.025392
 ```
 * A file named `msci.ctl.betaweights.csv` has been created inside the `MSCI/` folder. This file contains the integration weights and temperatures used for thermodynamic integration (`model.ctl.betaweights.csv` is generated in each `MODEL/` directory).
 
-Next, we should run BPP on all 32 × 4 = 128 control files (32 per models) to obtain the power posterior samples needed to approximate the marginal likelihoods for model comparison.
+Next, BPP should be run on all 128 control files (32 per model) to generate the power posterior samples required for estimating the marginal likelihood of each model via thermodynamic integration. However, since this step is computationally intensive, we will skip running it here. Instead, we provide the output files from completed runs below, which will be used to compute the marginal likelihoods.
+
+```bash
+cd
+cd BPP-DEMO
+
+# Download the archive containing output from precomputed runs
+wget https://github.com/bpp/smbe-2025-workshop/raw/main/output/BF.tar.gz
+
+# Alternatively, using curl:
+# curl -L -O https://github.com/bpp/smbe-2025-workshop/raw/main/output/BF.tar.gz
+
+# Extract the archive
+tar zxvf BF.tar.gz
+```
+
+After extraction, you should see a directory named `BF/` containing four subdirectories: `MSCI/`, `MSCM/`, `ABC/`, and `BCA/`. Each of these contains:
+* 32 BPP output files (one for each power posterior point)
+* A `model.ctl.betaweights.csv` file containing the integration weights and temperatures.
+
+Calculate the marginal likelihood for the `MSCI` model:
+
+```bash
+cd BF/MSCI
+
+# Extract BFbeta values from each of the 32 output files and write them to col32.txt
+grep BFbeta msci-{1..32}.txt | cut -d '=' -f 3 | sed 's/^ //' > col32.txt;
+
+# # Combine integration weights from the CSV file with BFbeta values
+paste -d ',' <(tail -n +2 msci.ctl.betaweights.csv) col32.txt > bf.txt
+
+# # Fix formatting issue: remove extra comma (resulting from paste on a CSV with a leading empty column)
+sed -i 's/,,/,/' bf.txt
+
+# Compute the marginal likelihood using the trapezoidal rule approximation:
+# Multiply weight × BFbeta for each line, sum the products, then divide by 2
+cut -f 2,3 -d',' bf.txt | tail -n +2 | awk -F ',' '{printf "%.6f\n", $1 * $2}' | paste -sd+ | bc -l | awk '{printf "%.6f\n", $1/2}'
+```
+
 
 ## Bayes factor approximation with the Savage-Dickey density ratio
 

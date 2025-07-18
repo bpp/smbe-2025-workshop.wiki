@@ -605,11 +605,3 @@ Below are some results from our runs.
 See the theta models regarding population size parameters. See page 28 of the [BPP manual](https://github.com/bpp/bpp/blob/master/bpp4DOC.pdf)
 
 #### Next: [Optional: Hypothesis testing with BPP](Hypothesis-testing-with-BPP)
-
-
-
-BF:
-```bash
-bpp --bfdriver mscm.ctl --points 32
-for i in {1..32}; do sed -i "s/mscm/mscm-${i}/" mscm.ctl.$i; done
-```

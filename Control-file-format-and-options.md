@@ -184,4 +184,4 @@ phiprior = a b           # Beta(a,b)
 
 ![](https://github.com/bpp/smbe-2025-workshop/blob/main/figs/plot-prior-beta.png)
 
-#### Next: [Models of gene flow](hhttps://github.com/bpp/smbe-2025-workshop/wiki/Models-of-gene-flow)
+#### Next: [Models of gene flow](https://github.com/bpp/smbe-2025-workshop/wiki/Models-of-gene-flow)

@@ -176,6 +176,12 @@ qinvgamma(c(0.025, 0.975), a, b)   # calculates the 95% interval
 
 Small $\alpha$ values (e.g. 2,3) represent diffuse priors while larger values like 10,20,100 represent informative priors.
 
+Finally, the introgression probability parameter is assigned a Beta prior. The diagram below illustrates various Beta distributions; note that Beta(1, 1) corresponds to a uniform distribution.
+
+```
+phiprior = a b           # Beta(a,b)
+```
+
 ![](https://github.com/bpp/smbe-2025-workshop/blob/main/figs/plot-prior-beta.png)
 
 #### Next: [Models of gene flow](hhttps://github.com/bpp/smbe-2025-workshop/wiki/Models-of-gene-flow)

@@ -143,7 +143,7 @@ Typically, we need to make at least two runs in order to check for convergence. 
 ### :zzz: Synchronization point: Make sure everybody reached this stage
 
 Once the analysis is complete, we will examine the BPP output. The initial section contains a table summarizing the node relationships in the species tree, along with details of any nodes involved in hybridization or introgression events.
-See a sample [output file](https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci/msci-r1.txt) for the MSC-I analysis.
+See a sample [output file](https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci-r1.txt) for the MSC-I analysis.
 
 ```
 Analysis started at: Thu Jul 17 12:32:51 2025

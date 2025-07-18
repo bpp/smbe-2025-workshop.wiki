@@ -72,8 +72,6 @@ For all BPP analyses there are three necessary input files:
 
 #### Next: [Control file format and options](Control-file-format-and-options)
 
-[BPP assumptions](https://github.com/bpp/smbe-2025-workshop/wiki/BPP-assumptions-models-and-input-files) | [BPP control file](https://github.com/bpp/smbe-2025-workshop/wiki/Control-file-format-and-options) | [Parameter Estimation with BPP](https://github.com/bpp/smbe-2025-workshop/wiki/Parameter-estimation-under-the-MSC-I-model) 
-
 ***
 ## References
 

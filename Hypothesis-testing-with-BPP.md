@@ -191,7 +191,7 @@ Based on the marginal likelihoods, determine which model provides the best fit t
 
 #### Plotting E[log-likelihood] vs β for Thermodynamic Integration
 
-[This script]( reads a CSV file (`bf.txt`) containing three columns:
+[This script](https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/scripts/bf-plot.py) reads a CSV file (`bf.txt`) containing three columns:
 
 - `beta`: the power posterior parameter (β), ranging from 0 (prior) to 1 (posterior),
 - `weight`: the Gauss–Legendre quadrature weights,

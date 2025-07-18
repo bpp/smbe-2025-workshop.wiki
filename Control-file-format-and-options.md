@@ -179,5 +179,3 @@ Small $\alpha$ values (e.g. 2,3) represent diffuse priors while larger values li
 ![](https://github.com/bpp/smbe-2025-workshop/blob/main/figs/plot-prior-beta.png)
 
 #### Next: [Models of gene flow](hhttps://github.com/bpp/smbe-2025-workshop/wiki/Models-of-gene-flow)
-
-[Species Tree Inference with Astral](https://github.com/Pas-Kapli/phylophysalia2023/wiki/Species-Tree-inference-with-Astral) | [BPP assumptions](https://github.com/Pas-Kapli/phylophysalia2023/wiki/BPP-assumptions-models-and-input-files) | [BPP control file](https://github.com/Pas-Kapli/phylophysalia2023/wiki/Control-file-format-and-options) | [Species Tree Inference with BPP](https://github.com/Pas-Kapli/phylophysalia2023/wiki/Species-tree-inference-(Baobab-dataset)) | [Parameter Estimation with BPP](https://github.com/Pas-Kapli/phylophysalia2023/wiki/Parameter-estimation-under-the-MSC-(Baobab-dataset)) 

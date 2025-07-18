@@ -85,6 +85,8 @@ curl -L -o ABC/abc.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/
 curl -L -o BCA/abc.ctl https://raw.githubusercontent.com/bpp/smbe-2025-workshop/refs/heads/main/data/bca.ctl
 ```
 
+#### Generate control files
+
 Next, we generate 32 control files for each model using the Gauss–Legendre quadrature rule. These are used for thermodynamic integration to estimate marginal likelihoods. 
 
 ```bash
@@ -121,6 +123,8 @@ jobname = msci-3
 BayesFactorBeta = 0.017619   # w=0.025392
 ```
 * A file named `msci.ctl.betaweights.csv` has been created inside the `MSCI/` folder. This file contains the integration weights and temperatures used for thermodynamic integration (`model.ctl.betaweights.csv` is generated in each `MODEL/` directory).
+
+#### Running BPP (or maybe not?)
 
 Next, BPP should be run on all 128 control files (32 per model) to generate the power posterior samples required for estimating the marginal likelihood of each model via thermodynamic integration. However, since this step is computationally intensive, we will skip running it here. Instead, we provide the output files from completed runs below, which will be used to compute the marginal likelihoods.
 

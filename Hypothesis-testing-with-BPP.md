@@ -222,7 +222,7 @@ Suppose we have a scalar parameter $\phi$ (e.g., an introgression probability), 
 
 These models are nested, since $M_0$ is a special case of $M_1$ with a fixed parameter value.
 
-Let $(\phi^{(1)},\phi^{(2)},\ldots,\phi^{(N)})$ be an MCMC sample from the **posterior distribution** $\pi(\phi\ |\ X)$ under model $M_1$. These are the $\phi$ values (introgression probability) sampled during the MCMC, with the values for other parameters ignored.
+Let $ (\phi^{(1)},\phi^{(2)},\ldots,\phi^{(N)}) $ be an MCMC sample from the **posterior distribution** $\pi(\phi\ |\ X)$ under model $M_1$. These are the $\phi$ values (introgression probability) sampled during the MCMC, with the values for other parameters ignored.
 
 To approximate the Bayes factor, we define a *null region* or region of null effects,around $\phi_0$, for example:
 

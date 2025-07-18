@@ -14,7 +14,7 @@ SampleName5  SpeciesName
 ```
 The delimiter between `SampleName` and `SpeciesName` may be space(s), tab(s) or a mixture of the two characters. 
 
-See the [Imap file](https://raw.githubusercontent.com/Pas-Kapli/phylophysalia2023/main/data/baobab.map.txt) for the Baobab dataset.
+See an example [Imap file](https://raw.githubusercontent.com/Pas-Kapli/phylophysalia2023/main/data/baobab.map.txt) for an *Adansonia* dataset.
 
 
 ## Sequence file

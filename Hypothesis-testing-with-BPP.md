@@ -146,7 +146,7 @@ After extraction, you should see a directory named `BF/` containing four subdire
 * 32 BPP output files (one for each power posterior point)
 * A `model.ctl.betaweights.csv` file containing the integration weights and temperatures.
 
-#### Calculating marginal likelihoods 
+#### Calculating marginal likelihoods and deciding on best fitting model
 
 Calculate the marginal likelihood for the `MSCI` model:
 

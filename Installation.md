@@ -1,6 +1,6 @@
 **Detailed instructions on installing BPP are available on the [GitHub site](https://github.com/bpp/bpp)**.
 
-For this tutorial we will use **BPP v4.8.2**. You can either [compile BPP from source](https://github.com/bpp/smbe-2025-workshop/wiki/Installation#compiling-bpp-from-source), or [download a pre-compiled binary distribution](https://github.com/bpp/smbe-2025-workshop/wiki/Installation#pre-compiled-bpp-binaries):
+For this tutorial we will use **BPP v4.8.4**. You can either [compile BPP from source](https://github.com/bpp/smbe-2025-workshop/wiki/Installation#compiling-bpp-from-source), or [download a pre-compiled binary distribution](https://github.com/bpp/smbe-2025-workshop/wiki/Installation#pre-compiled-bpp-binaries):
 
 ***
 
@@ -11,9 +11,9 @@ You can download and compile the source distribution (smaller download size) or 
 **Source distribution** To download the source distribution from a [release](https://github.com/bpp/bpp/releases) and build the executable and documentation, use the following commands:
 
 ```
-wget https://github.com/bpp/bpp/archive/v4.8.2.tar.gz
-tar zxvf v4.8.2.tar.gz
-cd bpp-4.8.2/src
+wget https://github.com/bpp/bpp/archive/v4.8.4.tar.gz
+tar zxvf v4.8.4.tar.gz
+cd bpp-4.8.4/src
 make
 ```
 
@@ -33,42 +33,42 @@ Binary distributions are provided for x86-64, aarch64 and ppc64le systems runnin
 
 * For a **GNU/Linux x86_64** system:
 ```bash
-wget https://github.com/bpp/bpp/releases/download/v4.8.2/bpp-4.8.2-linux-x86_64.tar.gz
-tar zxvf bpp-4.8.2-linux-x86_64.tar.gz
+wget https://github.com/bpp/bpp/releases/download/v4.8.4/bpp-4.8.4-linux-x86_64.tar.gz
+tar zxvf bpp-4.8.4-linux-x86_64.tar.gz
 ```
 
 * For a **GNU/Linux aarch64 (ARM64)** system:
 ```bash
-wget https://github.com/bpp/bpp/releases/download/v4.8.2/bpp-4.8.2-linux-aarch64.tar.gz
-tar zxvf bpp-4.8.2-linux-aarch64.tar.gz
+wget https://github.com/bpp/bpp/releases/download/v4.8.4/bpp-4.8.4-linux-aarch64.tar.gz
+tar zxvf bpp-4.8.4-linux-aarch64.tar.gz
 ```
 
 * For a **GNU/Linux ppc64le** system:
 ```bash
-wget https://github.com/bpp/bpp/releases/download/v4.8.2/bpp-4.8.2-linux-ppc64le.tar.gz
-tar zxvf bpp-4.8.2-linux-ppc64le.tar.gz
+wget https://github.com/bpp/bpp/releases/download/v4.8.4/bpp-4.8.4-linux-ppc64le.tar.gz
+tar zxvf bpp-4.8.4-linux-ppc64le.tar.gz
 ```
 
 * For a **Mac with an Apple Silicon CPU**:
 ```bash
-wget https://github.com/bpp/bpp/releases/download/v4.8.2/bpp-4.8.2-macos-aarch64.tar.gz
-tar zxvf bpp-4.8.2-macos-aarch64.tar.gz
+wget https://github.com/bpp/bpp/releases/download/v4.8.4/bpp-4.8.4-macos-aarch64.tar.gz
+tar zxvf bpp-4.8.4-macos-aarch64.tar.gz
 ```
 
 * For a **Mac with an Intel CPU**:
 ```bash
-wget https://github.com/bpp/bpp/releases/download/v4.8.2/bpp-4.8.2-macos-x86_64.tar.gz
-tar zxvf bpp-4.8.2-macos-x86_64.tar.gz
+wget https://github.com/bpp/bpp/releases/download/v4.8.4/bpp-4.8.4-macos-x86_64.tar.gz
+tar zxvf bpp-4.8.4-macos-x86_64.tar.gz
 ```
 
 * If you are using **Windows**, download and extract (unzip) the contents of this file:
 ```bash
-https://github.com/bpp/bpp/releases/download/v4.8.2/bpp-4.8.2-win-x86_64.zip
+https://github.com/bpp/bpp/releases/download/v4.8.4/bpp-4.8.4-win-x86_64.zip
 ```
 
-**Linux and Mac**: You will now have the binary distribution in a folder called `bpp-4.8.2-linux-x86_64` or `bpp-4.8.2-macos-x86_64`. The binary file is located in the `bin` subfolder, i.e. `bin/bpp`. We recommend making a copy or a symbolic link to the binary in a folder included in your `$PATH`. 
+**Linux and Mac**: You will now have the binary distribution in a folder called `bpp-4.8.4-linux-x86_64` or `bpp-4.8.4-macos-x86_64`. The binary file is located in the `bin` subfolder, i.e. `bin/bpp`. We recommend making a copy or a symbolic link to the binary in a folder included in your `$PATH`. 
 
-**Windows**: You will now have the binary distribution in a folder called `bpp-4.8.2-win-x86_64`. The bpp executable is called `bpp.exe`.
+**Windows**: You will now have the binary distribution in a folder called `bpp-4.8.4-win-x86_64`. The bpp executable is called `bpp.exe`.
 
 Older versions are available in [releases](https://github.com/bpp/bpp/releases)
 
@@ -76,7 +76,7 @@ Older versions are available in [releases](https://github.com/bpp/bpp/releases)
 
 ```bash
 mkdir -p $HOME/bin
-cp bpp-4.8.2-linux-x86_64/bin/bpp $HOME/bin
+cp bpp-4.8.4-linux-x86_64/bin/bpp $HOME/bin
 export PATH=$PATH:$HOME/bin
 ```
 
@@ -95,18 +95,18 @@ Connect to the computer via ssh, and install the BPP program by creating a `$HOM
 ssh username@IPADDRESS
 
 # download and install BPP
-wget https://github.com/bpp/bpp/releases/download/4.8.2/bpp-4.8.2-linux-x86_64.tar.gz
-tar zxvf bpp-4.8.2-linux-x86_64.tar.gz
+wget https://github.com/bpp/bpp/releases/download/4.8.4/bpp-4.8.4-linux-x86_64.tar.gz
+tar zxvf bpp-4.8.4-linux-x86_64.tar.gz
 mkdir bin
-cp bpp-4.8.2-linux-x86_64/bin/bpp bin
+cp bpp-4.8.4-linux-x86_64/bin/bpp bin
 
 # include '$HOME/bin' in your PATH
 export PATH=$PATH:$HOME/bin
 echo 'PATH=$PATH:$HOME/bin' >> $HOME/.bashrc      # only run this once
 
 # delete the temporary files
-rm -Rf bpp-4.8.2-linux-x86_64
-rm bpp-4.8.2-linux-x86_64.tar.gz
+rm -Rf bpp-4.8.4-linux-x86_64
+rm bpp-4.8.4-linux-x86_64.tar.gz
 ```
 
 ### Obtaining the tutorial files

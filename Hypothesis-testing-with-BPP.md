@@ -54,13 +54,13 @@ Here, we will compare the fit of four models on our simulated data:
     <td>MSC-I</td><td>Episodic introgression from B to C</td><td><a href="https://github.com/bpp/smbe-2025-workshop/blob/main/data/msci.ctl">msci.ctl</a></td>
   </tr>
   <tr>
-    <td>MSC-M</td><td>Continuous migration from B to C</td><td><a href="https://github.com/bpp/smbe-2025-workshop/blob/main/data/mscm.ctl">mscm.ctl</a></td>
-  </tr>
-  <tr>
     <td>ABC</td><td>No gene flow, A and B sister</td><td><a href="https://github.com/bpp/smbe-2025-workshop/blob/main/data/abc.ctl">abc.ctl</a></td>
   </tr>
   <tr>
     <td>BCA</td><td>No gene flow, B and C sister</td><td><a href="https://github.com/bpp/smbe-2025-workshop/blob/main/data/bca.ctl">bca.ctl</a></td>
+  </tr>
+  <tr>
+    <td>MSC-M</td><td>Continuous migration from B to C</td><td><a href="https://github.com/bpp/smbe-2025-workshop/blob/main/data/mscm.ctl">mscm.ctl</a></td>
   </tr>
 </table>
 

@@ -44,6 +44,8 @@ We will use 8 steps here to expedite the process, but we will also examine some 
 
 Here, we will compare the fit of four models on our simulated data:
 
+![](https://github.com/bpp/smbe-2025-workshop/blob/main/figs/4-small.png)
+
 <table>
   <tr>
     <td><b>Model</b></td><td><b>Description</b></td><td><b>Control file</b></td>

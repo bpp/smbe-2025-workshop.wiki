@@ -300,10 +300,17 @@ You can download the following [script file](https://raw.githubusercontent.com/b
 ```
 wget https://raw.githubusercontent.com/bpp/smbe-2025-workshop/scripts/savage-dickey.py
 chmod +x savage-dickey.py
-./savage-dickey.py 0.01 "phi:8<-6:T<-S" 1 1 mcmc.model2.txt
+./savage-dickey.py 0.01 "phi:8<-6:T<-S" 1 1 mcmc-r1.mcmc.txt
 ```
 **Note:** it's important to enclose the column name "phi:8<-6:T<-S" in quotes to escape the character <-, which may otherwise cause issues with the linux shell (bash).
 
 The syntax is: `./savage-dickey.py cutoff column beta_prior_a beta_prior_b mcmcfile`
 
+You can use the MCMC file from the previous exercise:
+```bash
+wget https://raw.githubusercontent.com/bpp/smbe-2025-workshop/main/output/msci-r1.tar.gz
+tar zxvf msci-r1.tar.gz
+
+./savage-dickey.py 0.01 "phi:8<-6:T<-S" 1 1 mcmc-r1.mcmc.txt
+```
 Based on the Bayes factor approximation, decide which model provides the best fit to the data.

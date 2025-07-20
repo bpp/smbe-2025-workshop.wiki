@@ -113,7 +113,7 @@ rm bpp-4.8.4-linux-x86_64.tar.gz
 
 ```bash
 cd
-wget https://github.com/bpp/smbe-2025-workshop/raw/main/data/sim.tar.gz
+wget https://github.com/bpp/smbe-2025-workshop/raw/main/data/BPP-DEMO.tar.gz
 tar zxvf sim.tar.gz
 rm sim.tar.gz
 ```
